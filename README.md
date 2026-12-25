@@ -17,12 +17,6 @@ injector payloads (DarkTunnel / HTTP Injector style).
 
 <div align="center">
 
-### 📢 Join Our Telegram Channel for Support & Updates
-
-[![Telegram](https://img.shields.io/badge/Join-@wolfesim-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wolfesim)
-
-**https://t.me/wolfesim**
-
 </div>
 
 ---
@@ -65,7 +59,7 @@ injector payloads (DarkTunnel / HTTP Injector style).
 ## 🚀 Installation
 
 ```bash
-wget -O install.sh https://raw.githubusercontent.com/mrzain1915-wq/ZainWolf-VPS/main/install.sh && chmod +x install.sh && ./install.sh
+wget -O install.sh https://raw.githubusercontent.com/bloomlite629-web/Bloomsky-VPS/main/install.sh && chmod +x install.sh && ./install.sh
 ```
 
 The script asks for your domain (example: `ssh.yourdomain.com`), installs
@@ -80,7 +74,7 @@ menu
 
 ```
 ==================================================
-        Z A I N W O L F   V P S   P A N E L
+        BLOOM SKY  V P S   P A N E L
      SSH  |  Python Proxy  |  V2Ray  |  Trojan  |  SlowDNS
 ==================================================
 
